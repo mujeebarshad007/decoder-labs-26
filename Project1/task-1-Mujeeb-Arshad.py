@@ -1,5 +1,5 @@
 # Rule Based AI Chatbot
-# Tayyaba Zafar
+# Mujeeb Arshad
 # DecodeLabs AI Internship
 # Project 1
 
@@ -40,7 +40,6 @@ while True:
         print("- good morning")
         print("- good night")
         print("- bye")
-        print("- who created me?")
         print("- what can you do")
         print("- how are you")
         print("- who are you")
@@ -72,7 +71,7 @@ while True:
         print(f"Bot: You're welcome, {name}!")
 
     elif message == "who created you":
-        print("Bot: I was created by Tayyaba.")
+        print("Bot: I was created by Mujeeb.")
 
     elif message == "good morning":
         print(f"Bot: Good morning {name}!")
@@ -80,9 +79,7 @@ while True:
     elif message == "good night":
         print(f"Bot: Good night {name}! Sweet dreams.")
 
-    elif message in ["who created me?"]:
-        print(f"Bot: Niko is my creator.")
-        
+
     elif message in ["bye", "exit", "quit"]:
         print(f"Bot: Goodbye {name}! Have a nice day.")
         break
